@@ -29,9 +29,9 @@ Requires macOS 14 or later on Apple silicon.
 Needs the Xcode command line tools (`xcode-select --install`).
 
 ```bash
-./scripts/build.sh            # build/Ledge.app
-./scripts/build.sh --install  # also replace /Applications/Ledge.app and relaunch
-./scripts/make-dmg.sh         # build/Ledge-<version>.dmg
+bash scripts/build.sh           # build/Ledge.app
+bash scripts/build.sh --install  # also replace /Applications/Ledge.app and relaunch
+bash scripts/make-dmg.sh        # build/Ledge-<version>.dmg
 ```
 
 Google Calendar needs an OAuth client. Release builds include the project's own; for your own build, create a **Desktop app** OAuth client in Google Cloud and save it as `Config/GoogleClient.plist` with keys `ClientID` and `ClientSecret` (this file is git-ignored).
