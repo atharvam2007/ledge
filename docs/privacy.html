@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledge privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<div class="island"><i></i><b><span></span><span></span><span></span><span></span></b></div>
+<h1 style="font-size:40px">Privacy policy</h1>
+<p class="tag" style="font-size:15px">Last updated: December 18, 2026</p>
+
+<p>Ledge is a free, open-source Mac app. It runs entirely on your Mac. There are no Ledge servers, no accounts, no analytics, no ads and no tracking. The developer never receives any of your data.</p>
+
+<h2>Google Calendar</h2>
+<p>If you choose to add a Google account, Ledge asks Google for these permissions only:</p>
+<ul>
+  <li><code>calendar.readonly</code>: read your calendars and events.</li>
+  <li><code>openid</code> and <code>email</code>: know which account you added, so it can be labelled in Settings.</li>
+</ul>
+<p>Ledge uses this data only to show your upcoming events in the notch and in its calendar view on your Mac. Ledge cannot create, change or delete events, and it does not use Gmail, Drive or any other Google service.</p>
+<ul>
+  <li><b>Where it goes:</b> calendar data travels directly between your Mac and Google (<code>googleapis.com</code>). It is never sent anywhere else.</li>
+  <li><b>What's stored:</b> events are kept in memory only, while Ledge runs. The sign-in token Google issues is saved in a file in your user Library (<code>~/Library/Application Support/Ledge</code>) that only your macOS account can read, and is excluded from Time Machine backups. Your Google password is never seen by Ledge: you sign in on Google's own page in your browser.</li>
+  <li><b>Sharing:</b> Ledge does not share, sell or transfer Google user data to anyone, does not use it for advertising, and does not use it to train AI or machine-learning models.</li>
+  <li><b>Removing access:</b> remove the account in Ledge's Settings (this deletes the token and revokes it at Google), or revoke Ledge at any time from your Google Account under <i>Security → Third-party connections</i>.</li>
+</ul>
+<p>Ledge's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Everything else on your Mac</h2>
+<ul>
+  <li><b>Now playing, volume, brightness, battery, Bluetooth devices, mic and camera status</b> are read from macOS to show in the island and never leave your Mac.</li>
+  <li><b>Notes, the file tray and clipboard history</b> are saved in <code>~/Library/Application Support/Ledge</code>. Clipboard history skips passwords and items marked private by password managers, and can be turned off in Settings, which deletes it.</li>
+  <li><b>Camera mirror</b> shows the camera only while that tab is open. Nothing is recorded or saved.</li>
+  <li><b>Claude Code alerts</b> (optional) add a small hook to <code>~/.claude/settings.json</code> that tells Ledge when a session finishes. Turning it off removes the hook.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/atharvam2007/ledge/issues">github.com/atharvam2007/ledge</a><!-- CONTACT_EMAIL -->.</p>
+
+<footer><a href="index.html">Ledge home</a></footer>
+</main></body>
+</html>
